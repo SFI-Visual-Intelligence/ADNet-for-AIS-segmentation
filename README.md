@@ -1,3 +1,5 @@
+Paper: Self-Supervised Few-Shot Learning for Ischemic Stroke Lesion Segmentation ([Link](https://api.nva.unit.no/publication/0198cc64e9c0-42ec9635-399a-4b42-981f-6ff5e2fa76d8))
+
 # ADNet
 Code for the paper ["Self-Supervised Few-Shot Learning for Ischemic Stroke Lesion Segmentation"](), accepted for the ISBI 2023 conference.
 
